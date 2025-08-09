@@ -40,3 +40,14 @@ C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2
 C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2017\Primeiro Semestre\Santa C# noite\Bim02Aula19\ExChart\ExChart\obj\x86\Debug\ExChart.csproj.GenerateResource.Cache
 C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2017\Primeiro Semestre\Santa C# noite\Bim02Aula19\ExChart\ExChart\obj\x86\Debug\ExChart.exe
 C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2017\Primeiro Semestre\Santa C# noite\Bim02Aula19\ExChart\ExChart\obj\x86\Debug\ExChart.pdb
+C:\Users\unisanta\Downloads\Bim01Aula01\Material Consulta\Grafico\ExChart\bin\Debug\ExChart.exe.config
+C:\Users\unisanta\Downloads\Bim01Aula01\Material Consulta\Grafico\ExChart\bin\Debug\ExChart.exe
+C:\Users\unisanta\Downloads\Bim01Aula01\Material Consulta\Grafico\ExChart\bin\Debug\ExChart.pdb
+C:\Users\unisanta\Downloads\Bim01Aula01\Material Consulta\Grafico\ExChart\obj\x86\Debug\ExChart.csproj.AssemblyReference.cache
+C:\Users\unisanta\Downloads\Bim01Aula01\Material Consulta\Grafico\ExChart\obj\x86\Debug\ExChart.csproj.SuggestedBindingRedirects.cache
+C:\Users\unisanta\Downloads\Bim01Aula01\Material Consulta\Grafico\ExChart\obj\x86\Debug\ExChart.Form1.resources
+C:\Users\unisanta\Downloads\Bim01Aula01\Material Consulta\Grafico\ExChart\obj\x86\Debug\ExChart.Properties.Resources.resources
+C:\Users\unisanta\Downloads\Bim01Aula01\Material Consulta\Grafico\ExChart\obj\x86\Debug\ExChart.csproj.GenerateResource.cache
+C:\Users\unisanta\Downloads\Bim01Aula01\Material Consulta\Grafico\ExChart\obj\x86\Debug\ExChart.csproj.CoreCompileInputs.cache
+C:\Users\unisanta\Downloads\Bim01Aula01\Material Consulta\Grafico\ExChart\obj\x86\Debug\ExChart.exe
+C:\Users\unisanta\Downloads\Bim01Aula01\Material Consulta\Grafico\ExChart\obj\x86\Debug\ExChart.pdb

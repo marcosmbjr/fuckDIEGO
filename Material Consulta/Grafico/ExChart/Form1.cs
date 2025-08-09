@@ -27,5 +27,10 @@ namespace ExChart
             chart1.Series[0].Points.AddXY(6, 41);
             chart1.Series[0].Points.AddXY(7, 66);
         }
+
+        private void chart1_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

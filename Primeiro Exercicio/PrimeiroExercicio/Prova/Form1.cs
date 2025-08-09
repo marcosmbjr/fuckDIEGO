@@ -48,17 +48,20 @@ namespace Prova
                     listBox1.Items.Add(VendaCliente.getData());
                     listBox2.Items.Add(VendaCliente.getToneladas());
                     listBox3.Items.Add(VendaCliente.getValor());
+                   
+                    somatotalpeso += float.Parse(VendaCliente.getToneladas());
+                    somatotalvalor += float.Parse(VendaCliente.getValor());
                     BLL.getProximo();
                 }
-                for (int i = 0; i < listBox2.Items.Count; i++)
+                /*for (int i = 0; i < listBox2.Items.Count; i++)
                 {
-                    somatotalpeso += float.Parse(listBox2.Items[i].ToString());
+                    
                 
                 }
                 for (int i = 0; i < listBox3.Items.Count; i++)
                 {
-                    somatotalvalor += float.Parse(listBox3.Items[i].ToString());
-                }
+                    
+                }*/
                 textBox3.Text = somatotalpeso.ToString("F2");
                 textBox4.Text = somatotalvalor.ToString("F2");
             }
